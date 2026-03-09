@@ -1,0 +1,3 @@
+"""
+Store structured stage events.
+"""
